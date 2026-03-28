@@ -1,0 +1,76 @@
+{
+  "folders": [
+    "D:\\Android\\hustler_crm"
+  ],
+  "iterations": 20,
+  "audit_budget": 12000,
+  "groq_delay": 3,
+  "mode": "autonomous",
+  "backup_before_write": true,
+  "objective": "",
+  "enable_critic": true,
+  "enable_validation": true,
+  "validation_timeout": 120,
+  "max_file_fix_attempts": 2,
+  "max_folder_repair_attempts": 2,
+  "extra_validate_commands": [],
+  "stack_hints": [],
+  "tool_commands": [],
+  "tool_allowlist": [
+    "python",
+    "npm",
+    "npx",
+    "node",
+    "flutter",
+    "php",
+    "composer",
+    "go",
+    "cargo",
+    "uv",
+    "pytest",
+    "playwright"
+  ],
+  "browser_observe": true,
+  "browser_url": "http://127.0.0.1:3000",
+  "mcp_servers": [
+    {
+      "name": "github",
+      "transport": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-github"
+      ],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_TOKEN}"
+      }
+    },
+    {
+      "name": "supabase",
+      "transport": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@supabase/mcp-server-supabase"
+      ],
+      "env": {
+        "SUPABASE_ACCESS_TOKEN": "${SUPABASE_ACCESS_TOKEN}"
+      }
+    },
+    {
+      "name": "vercel",
+      "transport": "http",
+      "endpoint": "https://mcp.vercel.com",
+      "headers": {
+        "Authorization": "Bearer ${VERCEL_TOKEN}"
+      }
+    }
+  ],
+  "chat_model": "llama-3.3-70b-versatile",
+  "control": {},
+  "env": {
+    "GROQ_API_KEY": "",
+    "GEMINI_API_KEY": ""
+  },
+  "max_tokens": 4000
+}

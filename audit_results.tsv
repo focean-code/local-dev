@@ -1,0 +1,7 @@
+iteration	folder	strategy	score_before	score_after	tokens	status	notes
+1	mobiwave-bmu	fix_critical_only	42.00	35.00	0	ACCEPT	files_fixed:0
+2	mobiwave-bmu	fix_critical_only	21.00	21.00	0	REJECT	files_fixed:0
+1	mobiwave-bmu	fix_critical_only	27.00	26.00	0	ACCEPT	files_fixed:0
+1	mobiwave-bmu	fix_critical_only	46.00	38.00	0	ACCEPT	files_fixed:0
+1	mobiwave-bmu	fix_critical_only	20.00	20.00	0	REJECT	files_fixed:0
+1	hustler_crm	security_focused	36.00	36.00	0	REJECT	files_fixed:0,validated

@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Local Dev Console</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg: #0c1119;
+  --bg-soft: #121a26;
+  --bg-card: #161f2d;
+  --border: #2a3750;
+  --text: #dfe7f3;
+  --muted: #8ea1bd;
+  --accent: #6ee7b7;
+  --accent-2: #60a5fa;
+  --danger: #f87171;
+  --warn: #fbbf24;
+}
+body {
+  font-family: "Manrope", sans-serif;
+  background:
+    radial-gradient(circle at 20% 10%, rgba(96,165,250,.15), transparent 32%),
+    radial-gradient(circle at 80% 0%, rgba(110,231,183,.12), transparent 26%),
+    var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+.wrap { max-width: 1500px; margin: 0 auto; padding: 18px; }
+.header {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: linear-gradient(180deg, rgba(96,165,250,.12), transparent), var(--bg-soft);
+  padding: 18px;
+  margin-bottom: 14px;
+}
+.title {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+}
+.subtitle { color: var(--muted); margin-top: 4px; font-size: 13px; }
+.layout { display: grid; grid-template-columns: 1.4fr 1fr; gap: 14px; }
+@media (max-width: 1180px) { .layout { grid-template-columns: 1fr; } }
+.card {
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--bg-card);
+  padding: 14px;
+}
+.card h2 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+label { color: var(--muted); font-size: 12px; display: block; margin-bottom: 5px; }
+input, textarea, select {
+  width: 100%;
+  background: #0f1622;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 9px 10px;
+  font-size: 13px;
+}
+textarea { min-height: 86px; resize: vertical; }
+button {
+  background: #19263b;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 9px 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+button:hover { border-color: #3b4f72; }
+.btn-primary { background: #1d4ed8; border-color: #1d4ed8; color: #eff6ff; }
+.btn-success { background: #0f766e; border-color: #0f766e; color: #ecfeff; }
+.btn-danger { background: #7f1d1d; border-color: #7f1d1d; color: #fee2e2; }
+.pill {
+  display: inline-block;
+  font-size: 11px;
+  border-radius: 99px;
+  padding: 4px 8px;
+  border: 1px solid var(--border);
+  color: var(--muted);
+}
+.pill.ok { color: var(--accent); border-color: rgba(110,231,183,.4); }
+.pill.bad { color: var(--danger); border-color: rgba(248,113,113,.4); }
+.muted { color: var(--muted); font-size: 12px; }
+.folders { display: grid; gap: 6px; margin-top: 8px; }
+.folders .item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px;
+  background: #101827;
+}
+.stat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+@media (max-width: 700px) { .stat-grid { grid-template-columns: repeat(2, 1fr); } }
+.stat {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #101827;
+  padding: 10px;
+}
+.stat .k { color: var(--muted); font-size: 11px; }
+.stat .v { font-size: 18px; font-weight: 700; margin-top: 5px; }
+.table-wrap { max-height: 250px; overflow: auto; border: 1px solid var(--border); border-radius: 8px; }
+table { width: 100%; border-collapse: collapse; font-size: 12px; }
+th, td { padding: 8px; border-bottom: 1px solid #22304a; text-align: left; }
+th { position: sticky; top: 0; background: #101827; color: var(--muted); }
+.logs {
+  height: 220px;
+  overflow: auto;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #0f1622;
+  font-family: Consolas, monospace;
+  font-size: 12px;
+  padding: 8px;
+  line-height: 1.35;
+}
+.chat-box {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #0f1622;
+  min-height: 300px;
+  max-height: 420px;
+  overflow: auto;
+  padding: 8px;
+}
+.msg {
+  margin-bottom: 8px;
+  padding: 8px;
+  border: 1px solid #233252;
+  border-radius: 8px;
+}
+.msg .role { font-size: 11px; color: var(--muted); margin-bottom: 5px; }
+.msg.user { border-color: rgba(96,165,250,.45); }
+.msg.assistant { border-color: rgba(110,231,183,.35); }
+.msg pre { white-space: pre-wrap; font-family: inherit; font-size: 13px; }
+.cmd-help {
+  margin-top: 8px;
+  font-size: 11px;
+  color: var(--muted);
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section class="header">
+    <div class="title">Local Dev Console</div>
+    <div class="subtitle">Plan, launch, observe, audit, and iterate with AI + command console + MCP hooks.</div>
+  </section>
+
+  <div class="layout">
+    <div>
+      <section class="card">
+        <h2>Launch & Settings</h2>
+        <div class="grid2">
+          <div>
+            <label>Objective</label>
+            <textarea id="objectiveInput" placeholder="Example: Fix checkout errors, improve mobile overflow, audit auth security, modernize dashboard UI."></textarea>
+          </div>
+          <div>
+            <div class="grid2">
+              <div>
+                <label>Mode</label>
+                <select id="modeSelect">
+                  <option value="autonomous">autonomous</option>
+                  <option value="audit-only">audit-only</option>
+                </select>
+              </div>
+              <div>
+                <label>Validation timeout (s)</label>
+                <input id="validationTimeoutInput" type="number" min="15" step="5" value="120">
+              </div>
+              <div>
+                <label>Critic</label>
+                <select id="criticSelect">
+                  <option value="true">enabled</option>
+                  <option value="false">disabled</option>
+                </select>
+              </div>
+              <div>
+                <label>Runtime validation</label>
+                <select id="validationSelect">
+                  <option value="true">enabled</option>
+                  <option value="false">disabled</option>
+                </select>
+              </div>
+            </div>
+            <div class="row" style="margin-top:10px;">
+              <button class="btn-primary" onclick="saveSettings()">Save Settings</button>
+              <button class="btn-success" id="startBtn" onclick="startAgent()">Start</button>
+              <button class="btn-danger" id="stopBtn" onclick="stopAgent()">Stop</button>
+              <span id="agentPill" class="pill">idle</span>
+            </div>
+            <div class="row" style="margin-top:8px;">
+              <div style="flex:1;">
+                <label>Browser observation URL</label>
+                <input id="browserUrlInput" placeholder="http://127.0.0.1:3000">
+              </div>
+              <div style="width:160px;">
+                <label>Browser observer</label>
+                <select id="browserObserveSelect">
+                  <option value="true">enabled</option>
+                  <option value="false">disabled</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card" style="margin-top:14px;">
+        <h2>Folders & Tooling</h2>
+        <div class="row">
+          <input id="folderInput" placeholder="D:\\projects\\my-app">
+          <button onclick="addFolder()">Add Folder</button>
+        </div>
+        <div class="folders" id="foldersList"></div>
+        <div class="grid2" style="margin-top:10px;">
+          <div>
+            <label>Tool allowlist (JSON array)</label>
+            <textarea id="toolAllowlistInput">["python","npm","npx","node","flutter","php","composer","go","cargo","uv","pytest","playwright"]</textarea>
+          </div>
+          <div>
+            <label>MCP servers (JSON array)</label>
+            <textarea id="mcpServersInput" placeholder='[{"name":"playwright","command":"npx","args":["-y","@modelcontextprotocol/server-playwright"]}]'></textarea>
+          </div>
+        </div>
+        <div class="row" style="margin-top:8px;">
+          <button onclick="saveTooling()">Save Tooling</button>
+          <button onclick="applyMcpPresets()">Apply MCP Presets</button>
+          <button onclick="refreshMcp()">Refresh MCP Status</button>
+          <button onclick="testMcpStream()">Test MCP Stream</button>
+        </div>
+        <div id="mcpStatus" class="muted" style="margin-top:8px;">No MCP status yet.</div>
+      </section>
+
+      <section class="card" style="margin-top:14px;">
+        <h2>Audit & Runtime</h2>
+        <div class="stat-grid">
+          <div class="stat"><div class="k">State</div><div class="v" id="stateVal">idle</div></div>
+          <div class="stat"><div class="k">PID</div><div class="v" id="pidVal">-</div></div>
+          <div class="stat"><div class="k">Best Score</div><div class="v" id="bestVal">-</div></div>
+          <div class="stat"><div class="k">Iterations</div><div class="v" id="iterVal">0</div></div>
+        </div>
+        <div class="table-wrap" style="margin-top:10px;">
+          <table>
+            <thead><tr><th>Iter</th><th>Folder</th><th>Strategy</th><th>Before</th><th>After</th><th>Status</th></tr></thead>
+            <tbody id="resultsBody"><tr><td colspan="6" class="muted">No data</td></tr></tbody>
+          </table>
+        </div>
+        <div class="logs" id="logsBox" style="margin-top:10px;"></div>
+      </section>
+    </div>
+
+    <div>
+      <section class="card">
+        <h2>AI Chat + Command Console</h2>
+        <div class="chat-box" id="chatBox"></div>
+        <div class="row" style="margin-top:8px;">
+          <textarea id="chatInput" placeholder="Ask about code improvements, architecture, audits, or run slash commands."></textarea>
+        </div>
+        <div class="row" style="margin-top:8px;">
+          <button class="btn-primary" onclick="sendChat()">Send</button>
+          <button onclick="clearChat()">Clear Chat</button>
+        </div>
+        <div class="cmd-help">
+          Slash commands: <code>/status</code>, <code>/start autonomous</code>, <code>/stop</code>, <code>/run npm test</code>, <code>/mcp playwright tools/list {}</code>.
+        </div>
+      </section>
+    </div>
+  </div>
+</div>
+
+<script>
+const API = "/api";
+let poller = null;
+let chatMessages = [];
+
+function parseJsonOrFallback(text, fallback) {
+  try { return JSON.parse(text); } catch { return fallback; }
+}
+
+async function api(path, method = "GET", body = null) {
+  const opts = { method };
+  if (body) {
+    opts.headers = { "Content-Type": "application/json" };
+    opts.body = JSON.stringify(body);
+  }
+  const res = await fetch(API + path, opts);
+  if (!res.ok) return null;
+  return await res.json();
+}
+
+function setPill(state) {
+  const el = document.getElementById("agentPill");
+  el.textContent = state;
+  el.className = "pill " + (state === "running" ? "ok" : (state.startsWith("error") ? "bad" : ""));
+}
+
+function escapeHtml(text) {
+  return String(text || "").replace(/[&<>\"']/g, (c) => ({
+    "&":"&amp;", "<":"&lt;", ">":"&gt;", "\"":"&quot;", "'":"&#039;"
+  }[c]));
+}
+
+function renderChat() {
+  const box = document.getElementById("chatBox");
+  if (!chatMessages.length) {
+    box.innerHTML = `<div class="muted">No messages yet.</div>`;
+    return;
+  }
+  box.innerHTML = chatMessages.map((m) => `
+    <div class="msg ${m.role}">
+      <div class="role">${escapeHtml(m.role)}</div>
+      <pre>${escapeHtml(m.content)}</pre>
+    </div>
+  `).join("");
+  box.scrollTop = box.scrollHeight;
+}
+
+async function refreshStatus() {
+  const status = await api("/status");
+  if (!status) return;
+  const state = status.agent || "idle";
+  document.getElementById("stateVal").textContent = state;
+  document.getElementById("pidVal").textContent = status.pid || "-";
+  setPill(state);
+  document.getElementById("startBtn").disabled = state === "running";
+  document.getElementById("stopBtn").disabled = state !== "running";
+
+  const cfg = status.config || {};
+  document.getElementById("objectiveInput").value = cfg.objective || "";
+  document.getElementById("modeSelect").value = cfg.mode || "autonomous";
+  document.getElementById("validationTimeoutInput").value = cfg.validation_timeout || 120;
+  document.getElementById("criticSelect").value = String(!!cfg.enable_critic);
+  document.getElementById("validationSelect").value = String(!!cfg.enable_validation);
+  document.getElementById("toolAllowlistInput").value = JSON.stringify(cfg.tool_allowlist || [], null, 2);
+  document.getElementById("browserObserveSelect").value = String(!!cfg.browser_observe);
+  document.getElementById("browserUrlInput").value = cfg.browser_url || "http://127.0.0.1:3000";
+  document.getElementById("mcpServersInput").value = JSON.stringify(cfg.mcp_servers || [], null, 2);
+
+  const folders = status.folders || [];
+  const list = document.getElementById("foldersList");
+  list.innerHTML = folders.map((f) => `
+    <div class="item">
+      <div>${escapeHtml(f)}</div>
+      <button onclick="removeFolder('${encodeURIComponent(f)}')">Remove</button>
+    </div>
+  `).join("") || `<div class="muted">No folders configured.</div>`;
+}
+
+async function refreshResults() {
+  const data = await api("/results");
+  const rows = (data && data.rows) ? data.rows : [];
+  const body = document.getElementById("resultsBody");
+  if (!rows.length) {
+    body.innerHTML = `<tr><td colspan="6" class="muted">No data</td></tr>`;
+    return;
+  }
+  const recent = rows.slice(-20).reverse();
+  body.innerHTML = recent.map((r) => `
+    <tr>
+      <td>${escapeHtml(r.iteration)}</td>
+      <td>${escapeHtml(r.folder)}</td>
+      <td>${escapeHtml(r.strategy)}</td>
+      <td>${escapeHtml(r.score_before)}</td>
+      <td>${escapeHtml(r.score_after)}</td>
+      <td>${escapeHtml(r.status)}</td>
+    </tr>
+  `).join("");
+}
+
+async function refreshWisdom() {
+  const w = await api("/wisdom");
+  if (!w) return;
+  document.getElementById("bestVal").textContent = (w.best_score ?? "-");
+  document.getElementById("iterVal").textContent = (w.iterations ?? 0);
+}
+
+async function refreshLogs() {
+  const data = await api("/logs?n=120");
+  const lines = (data && data.lines) ? data.lines : [];
+  const box = document.getElementById("logsBox");
+  box.innerHTML = lines.map((x) => escapeHtml(x)).join("<br>");
+  box.scrollTop = box.scrollHeight;
+}
+
+async function refreshMcp() {
+  const data = await api("/mcp/status");
+  const rows = data?.servers || [];
+  const text = rows.length
+    ? rows.map((s) => `${s.name}: ${s.running ? "running" : "stopped"} (${s.command} ${(s.args || []).join(" ")})`).join(" | ")
+    : "No MCP servers configured.";
+  document.getElementById("mcpStatus").textContent = text;
+}
+
+async function refreshChat() {
+  const data = await api("/chat");
+  chatMessages = data?.messages || [];
+  renderChat();
+}
+
+async function saveSettings() {
+  const payload = {
+    objective: document.getElementById("objectiveInput").value || "",
+    mode: document.getElementById("modeSelect").value || "autonomous",
+    validation_timeout: parseInt(document.getElementById("validationTimeoutInput").value || "120", 10),
+    enable_critic: document.getElementById("criticSelect").value === "true",
+    enable_validation: document.getElementById("validationSelect").value === "true",
+    browser_observe: document.getElementById("browserObserveSelect").value === "true",
+    browser_url: document.getElementById("browserUrlInput").value || "http://127.0.0.1:3000",
+  };
+  await api("/config/save", "POST", payload);
+  await refreshStatus();
+}
+
+async function saveTooling() {
+  const payload = {
+    tool_allowlist: parseJsonOrFallback(document.getElementById("toolAllowlistInput").value, []),
+    mcp_servers: parseJsonOrFallback(document.getElementById("mcpServersInput").value, []),
+  };
+  await api("/config/save", "POST", payload);
+  await refreshMcp();
+}
+
+async function applyMcpPresets() {
+  const res = await api("/presets/mcp/apply", "POST", {});
+  if (res?.ok) {
+    document.getElementById("mcpServersInput").value = JSON.stringify(res.mcp_servers || [], null, 2);
+    await refreshMcp();
+  }
+}
+
+async function testMcpStream() {
+  const servers = parseJsonOrFallback(document.getElementById("mcpServersInput").value, []);
+  if (!servers.length) return;
+  const server = servers[0].name;
+  const res = await api("/mcp/stream", "POST", {
+    server,
+    method: "tools/list",
+    params: {},
+    timeout: 20,
+    max_events: 20
+  });
+  chatMessages.push({ role: "assistant", content: "MCP stream test:\n" + JSON.stringify(res || {}, null, 2) });
+  renderChat();
+}
+
+async function startAgent() {
+  await api("/agent/start", "POST", { mode: document.getElementById("modeSelect").value || "autonomous" });
+  await refreshStatus();
+}
+
+async function stopAgent() {
+  await api("/agent/stop", "POST", {});
+  await refreshStatus();
+}
+
+async function addFolder() {
+  const folder = document.getElementById("folderInput").value.trim();
+  if (!folder) return;
+  await api("/folders/add", "POST", { path: folder });
+  document.getElementById("folderInput").value = "";
+  await refreshStatus();
+}
+
+async function removeFolder(encoded) {
+  await api("/folders/remove", "POST", { path: decodeURIComponent(encoded) });
+  await refreshStatus();
+}
+
+async function sendChat() {
+  const text = document.getElementById("chatInput").value.trim();
+  if (!text) return;
+  chatMessages.push({ role: "user", content: text });
+  renderChat();
+  document.getElementById("chatInput").value = "";
+  const response = await api("/chat/send", "POST", { messages: chatMessages });
+  if (response?.ok) {
+    chatMessages.push({ role: "assistant", content: response.content || "(no response)" });
+  } else {
+    chatMessages.push({ role: "assistant", content: response?.error || "Request failed." });
+  }
+  await api("/chat/save", "POST", { messages: chatMessages });
+  renderChat();
+}
+
+async function clearChat() {
+  chatMessages = [];
+  await api("/chat/clear", "POST", {});
+  renderChat();
+}
+
+async function tick() {
+  await refreshStatus();
+  await refreshWisdom();
+  await refreshResults();
+  await refreshLogs();
+}
+
+window.addEventListener("load", async () => {
+  await refreshChat();
+  await tick();
+  await refreshMcp();
+  poller = setInterval(tick, 2500);
+});
+</script>
+</body>
+</html>

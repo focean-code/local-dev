@@ -1,0 +1,4 @@
+timestamp	folder	file	category	severity	finding	line_hint	risk
+2026-03-10T20:27:47	Malanga	eslint.config.js	dead_code	low	The 'globals' import is unused and can be removed.	import globals from 'globals';	safe
+2026-03-10T20:28:08	Malanga	fix-residences-rls.sql	security	high	The script grants full permissions to the 'anon' role, potentially allowing unauthorized access to the residences table.	GRANT ALL ON residences TO anon;	risky
+2026-03-10T20:28:08	Malanga	fix-residences-rls.sql	security	medium	The script disables row-level security on the residences table, potentially reducing security restrictions.	ALTER TABLE residences DISABLE ROW LEVEL SECURITY;	risky

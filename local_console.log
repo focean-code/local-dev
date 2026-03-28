@@ -1,0 +1,453 @@
+[19:51:38] Server started
+[19:56:08] >>> Starting agent: C:\Python313\python.exe D:\Local Dev Console\autoresearch_local.py audit
+[19:56:31] [audit] scanning 1 folder(s)...
+[19:56:31] 
+[19:56:31] [Malanga]
+[19:56:31]   149 files
+[19:56:31]   [audit error] bugs: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] security: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] ui_frontend: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] dead_code: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] performance: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] backend: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] bugs: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] security: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] ui_frontend: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] dead_code: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] performance: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] backend: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] bugs: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] security: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] ui_frontend: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] dead_code: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] performance: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] backend: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] bugs: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] security: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] ui_frontend: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] dead_code: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] performance: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] backend: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] bugs: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] security: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] ui_frontend: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] dead_code: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] performance: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] backend: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] bugs: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] security: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] ui_frontend: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] dead_code: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] performance: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] backend: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] bugs: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] security: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] ui_frontend: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] dead_code: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] performance: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] backend: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] bugs: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] security: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] ui_frontend: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] dead_code: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] performance: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] backend: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] bugs: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] security: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] ui_frontend: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] dead_code: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] performance: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] backend: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:31]   [audit error] bugs: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:47]   [audit error] security: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}
+[19:56:47] >>> Agent stopped by user
+[20:23:31] >>> Starting agent: C:\Python313\python.exe D:\Local Dev Console\autoresearch_local.py audit
+[20:23:57] >>> Agent stopped by user
+[20:24:12] >>> Starting agent: C:\Python313\python.exe D:\Local Dev Console\autoresearch_local.py audit
+[20:24:28] >>> Agent stopped by user
+[20:26:46] Server started
+[20:26:59] >>> Starting agent: C:\Python313\python.exe D:\Local Dev Console\autoresearch_local.py audit
+[20:29:06] >>> Agent stopped by user
+[20:29:07] >>> Starting agent: C:\Python313\python.exe D:\Local Dev Console\autoresearch_local.py full
+[20:29:10] [full] 20 iterations across 1 folder(s)
+[20:29:10] Traceback (most recent call last):
+[20:29:10]   File "D:\Local Dev Console\autoresearch_local.py", line 508, in <module>
+[20:29:10]     if args.mode == "full":  mode_full()
+[20:29:10]                              ~~~~~~~~~^^
+[20:29:10]   File "D:\Local Dev Console\autoresearch_local.py", line 391, in mode_full
+[20:29:10]     print(f"\n\u2500\u2500 iteration {iteration}/{ITERATIONS} \u2500\u2500")
+[20:29:10]     ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[20:29:10]   File "C:\Python313\Lib\encodings\cp1252.py", line 19, in encode
+[20:29:10]     return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+[20:29:10]            ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[20:29:10] UnicodeEncodeError: 'charmap' codec can't encode characters in position 2-3: character maps to <undefined>
+[20:29:36] >>> Starting agent: C:\Python313\python.exe D:\Local Dev Console\autoresearch_local.py audit
+[20:29:57] >>> Agent stopped by user
+[00:07:04] Server started
+[00:14:43] Server started
+[00:16:56] >>> Starting agent: C:\Python313\python.exe D:\Local Dev Console\autoresearch_local.py autonomous
+[00:18:14] 
+[00:18:14] [autonomous] Starting with learned wisdom from 0 previous iterations
+[00:18:14]   Best score on record: inf
+[00:18:14]   Iterations: 20 × 1 folder(s)
+[00:18:14] 
+[00:18:14] 
+[00:18:14] ============================================================
+[00:18:14]   Iteration 1/20
+[00:18:14] ============================================================
+[00:18:14] 
+[00:18:14] [Malanga]
+[00:18:14]   [step 1/4] Measuring current code quality...
+[00:18:14]     [error] db-schema.sql: Expecting value: line 1 column 1 (char 0)
+[00:18:14]     [eslint.config.js] 3 findings
+[00:18:14]     [fix-residences-rls.sql] 5 findings
+[00:18:14]     [error] postcss.config.js: Extra data: line 2 column 1 (char 3)
+[00:18:14]     [README.md] 5 findings
+[00:18:14]     [tailwind.config.ts] 2 findings
+[00:18:14]     [vite.config.ts] 4 findings
+[00:18:14]     [budget] token limit reached (6702/6000)
+[00:18:14]     Score: 40.00
+[00:18:14]   [step 2/4] Selected strategy: fix_critical_only
+[00:18:14]     Only fix critical severity issues
+[00:18:14]   [step 3/4] Auditing and fixing...
+[00:18:14]   [step 4/4] Measuring improvement...
+[00:18:14]     [error] db-schema.sql: Expecting value: line 1 column 1 (char 0)
+[00:18:14]     [eslint.config.js] 4 findings
+[00:18:14]     [fix-residences-rls.sql] 3 findings
+[00:18:14]     [index.html] 4 findings
+[00:18:14]     [tailwind.config.ts] 2 findings
+[00:18:14]     [vite.config.ts] 2 findings
+[00:18:14]     [docs\roles_and_permissions.md] 5 findings
+[00:18:14]     [budget] token limit reached (6846/6000)
+[00:18:14]     Score: 29.00 (improvement: +11.00)
+[00:18:14] Traceback (most recent call last):
+[00:18:14]   File "D:\Local Dev Console\autoresearch_local.py", line 642, in <module>
+[00:18:14]     mode_autonomous()
+[00:18:14]     ~~~~~~~~~~~~~~~^^
+[00:18:14]   File "D:\Local Dev Console\autoresearch_local.py", line 556, in mode_autonomous
+[00:18:14]     print(f"  \u2713 ACCEPTED (improved by {improvement:.2f})")
+[00:18:14]     ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[00:18:14]   File "C:\Python313\Lib\encodings\cp1252.py", line 19, in encode
+[00:18:14]     return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+[00:18:14]            ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[00:18:14] UnicodeEncodeError: 'charmap' codec can't encode character '\u2713' in position 2: character maps to <undefined>
+[00:21:12] Server started
+[00:23:26] Server started
+[08:28:51] Server started
+[08:36:25] >>> Starting agent: C:\Python313\python.exe D:\Local Dev Console\autoresearch_local.py audit-only
+[08:37:13] 
+[08:37:13] [audit-only] Scanning 1 folder(s)...
+[08:37:13] 
+[08:37:13] [mobiwave-bmu]
+[08:37:13]     [skip] App.tsx too large
+[08:37:13]     [index.html] 2 findings
+[08:37:13]     [index.tsx] 3 findings
+[08:37:13]     [README.md] 3 findings
+[08:37:13]     [types.ts] 10 findings
+[08:37:13]     [vite.config.ts] 3 findings
+[08:37:13]     [components\AIChat.tsx] 7 findings
+[08:37:13]     [components\Auth.tsx] 7 findings
+[08:37:13]     [budget] token limit reached (12500/12000)
+[08:37:13]   7 files with issues
+[08:37:13]   35 total issues (0 critical)
+[08:37:13] 
+[08:43:11] >>> Starting agent: C:\Python313\python.exe D:\Local Dev Console\autoresearch_local.py autonomous
+[08:44:04] 
+[08:44:04] [autonomous] Starting with learned wisdom from 0 previous iterations
+[08:44:04]   Best score on record: 1000000000.00
+[08:44:04]   Iterations: 20 × 1 folder(s)
+[08:44:04] 
+[08:44:04] 
+[08:44:04] ============================================================
+[08:44:04]   Iteration 1/20
+[08:44:04] ============================================================
+[08:44:04] 
+[08:44:04] [mobiwave-bmu]
+[08:44:04]   [step 1/4] Measuring current code quality...
+[08:44:04]     [skip] App.tsx too large
+[08:44:04]     [index.html] 5 findings
+[08:44:04]     [index.tsx] 3 findings
+[08:44:04]     [vite.config.ts] 3 findings
+[08:44:04]     [components\AIChat.tsx] 9 findings
+[08:44:04]     [budget] token limit reached (7659/6000)
+[08:44:04]     Score: 29.00
+[08:44:04]   [step 2/4] Selected strategy: fix_critical_only
+[08:44:04]     Only fix critical severity issues
+[08:44:04]   [step 3/4] Auditing and fixing...
+[08:44:04]   [step 4/4] Measuring improvement...
+[08:44:04]     [skip] App.tsx too large
+[08:44:04]     [index.html] 6 findings
+[08:44:04]     [index.tsx] 3 findings
+[08:44:04]     [error] README.md: Extra data: line 3 column 1 (char 5)
+[08:44:04]     [types.ts] 5 findings
+[08:44:04]     [vite.config.ts] 4 findings
+[08:44:04]     [components\AIChat.tsx] 9 findings
+[08:44:04]     [budget] token limit reached (8216/6000)
+[08:44:04]     Score: 50.00 (improvement: -21.00)
+[08:44:04] Traceback (most recent call last):
+[08:44:04]   File "D:\Local Dev Console\autoresearch_local.py", line 649, in <module>
+[08:44:04]     mode_autonomous()
+[08:44:04]     ~~~~~~~~~~~~~~~^^
+[08:44:04]   File "D:\Local Dev Console\autoresearch_local.py", line 567, in mode_autonomous
+[08:44:04]     print(f"  \u2717 REJECTED (regressed by {-improvement:.2f})")
+[08:44:04]     ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[08:44:04]   File "C:\Python313\Lib\encodings\cp1252.py", line 19, in encode
+[08:44:04]     return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+[08:44:04]            ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[08:44:04] UnicodeEncodeError: 'charmap' codec can't encode character '\u2717' in position 2: character maps to <undefined>
+[08:57:09] Server started
+[08:57:22] >>> Starting agent: C:\Python313\python.exe D:\Local Dev Console\autoresearch_local.py autonomous
+[08:59:03] 
+[08:59:03] [autonomous] Starting with learned wisdom from 0 previous iterations
+[08:59:03]   Best score on record: 1000000000.00
+[08:59:03]   Iterations: 20 Ã— 1 folder(s)
+[08:59:03] 
+[08:59:03] 
+[08:59:03] ============================================================
+[08:59:03]   Iteration 1/20
+[08:59:03] ============================================================
+[08:59:03] 
+[08:59:03] [mobiwave-bmu]
+[08:59:03]   [step 1/4] Measuring current code quality...
+[08:59:03]     [skip] App.tsx too large
+[08:59:03]     [index.html] 5 findings
+[08:59:03]     [index.tsx] 4 findings
+[08:59:03]     [types.ts] 20 findings
+[08:59:03]     [vite.config.ts] 4 findings
+[08:59:03]     [budget] token limit reached (6339/6000)
+[08:59:03]     Score: 42.00
+[08:59:03]   [step 2/4] Selected strategy: fix_critical_only
+[08:59:03]     Only fix critical severity issues
+[08:59:03]   [step 3/4] Auditing and fixing...
+[08:59:03]   [step 4/4] Measuring improvement...
+[08:59:03]     [skip] App.tsx too large
+[08:59:03]     [index.html] 7 findings
+[08:59:03]     [index.tsx] 3 findings
+[08:59:03]     [error] README.md: Extra data: line 2 column 1 (char 3)
+[08:59:03]     [types.ts] 8 findings
+[08:59:03]     [vite.config.ts] 3 findings
+[08:59:03]     [components\AIChat.tsx] 5 findings
+[08:59:03]     [budget] token limit reached (7948/6000)
+[08:59:03]     Score: 35.00 (improvement: +7.00)
+[08:59:03]   âœ“ ACCEPTED (improved by 7.00)
+[08:59:03]   ðŸŽ¯ New personal best: 35.00
+[08:59:03] 
+[08:59:03] ============================================================
+[08:59:03]   Iteration 2/20
+[08:59:03] ============================================================
+[08:59:03] 
+[08:59:03] [mobiwave-bmu]
+[08:59:03]   [step 1/4] Measuring current code quality...
+[08:59:03]     [skip] App.tsx too large
+[08:59:03]     [index.html] 5 findings
+[08:59:03]     [index.tsx] 3 findings
+[08:59:03]     [vite.config.ts] 2 findings
+[08:59:03]     [components\AIChat.tsx] 5 findings
+[08:59:03]     [budget] token limit reached (7392/6000)
+[08:59:03]     Score: 21.00
+[08:59:03]   [step 2/4] Selected strategy: fix_critical_only
+[08:59:03]     Only fix critical severity issues
+[08:59:03]   [step 3/4] Auditing and fixing...
+[08:59:03]   [step 4/4] Measuring improvement...
+[08:59:03]     [skip] App.tsx too large
+[08:59:03]     [index.html] 4 findings
+[08:59:03]     [index.tsx] 4 findings
+[08:59:03]     [README.md] 2 findings
+[08:59:03]     [types.ts] 8 findings
+[08:59:03]     [vite.config.ts] 3 findings
+[08:59:03]     [components\AIChat.tsx] 6 findings
+[08:59:03]     [budget] token limit reached (8166/6000)
+[08:59:03]     Score: 38.00 (improvement: -17.00)
+[08:59:03]   âœ— REJECTED (regressed by 17.00)
+[08:59:03]   ðŸŽ¯ New personal best: 21.00
+[08:59:03] Traceback (most recent call last):
+[08:59:03]   File "D:\Local Dev Console\autoresearch_local.py", line 659, in <module>
+[08:59:03]     mode_autonomous()
+[08:59:03]     ~~~~~~~~~~~~~~~^^
+[08:59:03]   File "D:\Local Dev Console\autoresearch_local.py", line 608, in mode_autonomous
+[08:59:03]     if is_plateaued(recent_results, threshold=0.01):
+[08:59:03]        ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[08:59:03]   File "D:\Local Dev Console\autoresearch_local.py", line 453, in is_plateaued
+[08:59:03]     improvement = score_before - score_after  # positive = better
+[08:59:03]                   ~~~~~~~~~~~~~^~~~~~~~~~~~~
+[08:59:03] TypeError: unsupported operand type(s) for -: 'str' and 'str'
+[09:03:44] >>> Starting agent: C:\Python313\python.exe D:\Local Dev Console\autoresearch_local.py autonomous
+[09:04:37] 
+[09:04:37] [autonomous] Starting with learned wisdom from 0 previous iterations
+[09:04:37]   Best score on record: 1000000000.00
+[09:04:37]   Iterations: 20 Ã— 1 folder(s)
+[09:04:37] 
+[09:04:37] 
+[09:04:37] ============================================================
+[09:04:37]   Iteration 1/20
+[09:04:37] ============================================================
+[09:04:37] 
+[09:04:37] [mobiwave-bmu]
+[09:04:37]   [step 1/4] Measuring current code quality...
+[09:04:37]     [skip] App.tsx too large
+[09:04:37]     [index.html] 5 findings
+[09:04:37]     [index.tsx] 3 findings
+[09:04:37]     [README.md] 2 findings
+[09:04:37]     [vite.config.ts] 2 findings
+[09:04:37]     [components\AIChat.tsx] 10 findings
+[09:04:37]     [budget] token limit reached (8036/6000)
+[09:04:37]     Score: 27.00
+[09:04:37]   [step 2/4] Selected strategy: fix_critical_only
+[09:04:37]     Only fix critical severity issues
+[09:04:37]   [step 3/4] Auditing and fixing...
+[09:04:37]   [step 4/4] Measuring improvement...
+[09:04:37]     [skip] App.tsx too large
+[09:04:37]     [index.html] 5 findings
+[09:04:37]     [index.tsx] 3 findings
+[09:04:37]     [README.md] 3 findings
+[09:04:37]     [vite.config.ts] 3 findings
+[09:04:37]     [components\AIChat.tsx] 6 findings
+[09:04:37]     [budget] token limit reached (8075/6000)
+[09:04:37]     Score: 26.00 (improvement: +1.00)
+[09:04:37]   âœ“ ACCEPTED (improved by 1.00)
+[09:04:37]   ðŸŽ¯ New personal best: 26.00
+[09:04:37] Traceback (most recent call last):
+[09:04:37]   File "D:\Local Dev Console\autoresearch_local.py", line 659, in <module>
+[09:04:37]     mode_autonomous()
+[09:04:37]     ~~~~~~~~~~~~~~~^^
+[09:04:37]   File "D:\Local Dev Console\autoresearch_local.py", line 608, in mode_autonomous
+[09:04:37]     if is_plateaued(recent_results, threshold=0.01):
+[09:04:37]        ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[09:04:37]   File "D:\Local Dev Console\autoresearch_local.py", line 453, in is_plateaued
+[09:04:37]     improvement = score_before - score_after  # positive = better
+[09:04:37]                   ~~~~~~~~~~~~~^~~~~~~~~~~~~
+[09:04:37] TypeError: unsupported operand type(s) for -: 'str' and 'str'
+[09:13:49] >>> Starting agent: C:\Python313\python.exe D:\Local Dev Console\autoresearch_local.py autonomous
+[09:14:39] 
+[09:14:39] [autonomous] Starting with learned wisdom from 0 previous iterations
+[09:14:39]   Best score on record: 1000000000.00
+[09:14:39]   Iterations: 20 Ã— 1 folder(s)
+[09:14:39] 
+[09:14:39] 
+[09:14:39] ============================================================
+[09:14:39]   Iteration 1/20
+[09:14:39] ============================================================
+[09:14:39] 
+[09:14:39] [mobiwave-bmu]
+[09:14:39]   [step 1/4] Measuring current code quality...
+[09:14:39]     [skip] App.tsx too large
+[09:14:39]     [index.html] 5 findings
+[09:14:39]     [index.tsx] 2 findings
+[09:14:39]     [types.ts] 25 findings
+[09:14:39]     [vite.config.ts] 2 findings
+[09:14:39]     [budget] token limit reached (6158/6000)
+[09:14:39]     Score: 46.00
+[09:14:39]   [step 2/4] Selected strategy: fix_critical_only
+[09:14:39]     Only fix critical severity issues
+[09:14:39]   [step 3/4] Auditing and fixing...
+[09:14:39]   [step 4/4] Measuring improvement...
+[09:14:39]     [skip] App.tsx too large
+[09:14:39]     [index.html] 6 findings
+[09:14:39]     [index.tsx] 5 findings
+[09:14:39]     [README.md] 4 findings
+[09:14:39]     [types.ts] 6 findings
+[09:14:39]     [vite.config.ts] 2 findings
+[09:14:39]     [components\AIChat.tsx] 6 findings
+[09:14:39]     [budget] token limit reached (8065/6000)
+[09:14:39]     Score: 38.00 (improvement: +8.00)
+[09:14:39]   âœ“ ACCEPTED (improved by 8.00)
+[09:14:39]   ðŸŽ¯ New personal best: 38.00
+[09:14:39] Traceback (most recent call last):
+[09:14:39]   File "D:\Local Dev Console\autoresearch_local.py", line 659, in <module>
+[09:14:39]     mode_autonomous()
+[09:14:39]     ~~~~~~~~~~~~~~~^^
+[09:14:39]   File "D:\Local Dev Console\autoresearch_local.py", line 608, in mode_autonomous
+[09:14:39]     if is_plateaued(recent_results, threshold=0.01):
+[09:14:39]        ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[09:14:39]   File "D:\Local Dev Console\autoresearch_local.py", line 453, in is_plateaued
+[09:14:39]     improvement = score_before - score_after  # positive = better
+[09:14:39]                   ~~~~~~~~~~~~~^~~~~~~~~~~~~
+[09:14:39] TypeError: unsupported operand type(s) for -: 'str' and 'str'
+[09:18:07] >>> Starting agent: C:\Python313\python.exe D:\Local Dev Console\autoresearch_local.py autonomous
+[09:37:08] 
+[09:37:08] [autonomous] Starting with learned wisdom from 0 previous iterations
+[09:37:08]   Best score on record: 1000000000.00
+[09:37:08]   Iterations: 20 Ã— 1 folder(s)
+[09:37:08] 
+[09:37:08] 
+[09:37:08] ============================================================
+[09:37:08]   Iteration 1/20
+[09:37:08] ============================================================
+[09:37:08] 
+[09:37:08] [mobiwave-bmu]
+[09:37:08]   [step 1/4] Measuring current code quality...
+[09:37:08]     [skip] App.tsx too large
+[09:37:08]     [index.html] 4 findings
+[09:37:08]     [index.tsx] 2 findings
+[09:37:08]     [vite.config.ts] 2 findings
+[09:37:08]     [components\AIChat.tsx] 6 findings
+[09:37:08]     [budget] token limit reached (7504/6000)
+[09:37:08]     Score: 20.00
+[09:37:08]   [step 2/4] Selected strategy: fix_critical_only
+[09:37:08]     Only fix critical severity issues
+[09:37:08]   [step 3/4] Auditing and fixing...
+[09:37:08]   [step 4/4] Measuring improvement...
+[09:37:08]     [skip] App.tsx too large
+[09:37:08]     [index.html] 5 findings
+[09:37:08]     [index.tsx] 3 findings
+[09:37:08]     [README.md] 3 findings
+[09:37:08]     [types.ts] 5 findings
+[09:37:08]     [vite.config.ts] 2 findings
+[09:37:08]   [groq] rate limited â€” waiting 60s
+[09:37:08]   [groq] rate limited â€” waiting 120s
+[09:37:08]     [error] components\AIChat.tsx: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kkb4q2tkf6yb1p2v48eh1fd0` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 98632, Requested 2283. Please try again in 13m10.56s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+[09:37:08]   [groq] rate limited â€” waiting 60s
+[09:37:08]   [groq] rate limited â€” waiting 120s
+[09:37:08]     [error] components\Auth.tsx: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kkb4q2tkf6yb1p2v48eh1fd0` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 98422, Requested 3510. Please try again in 27m49.248s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+[09:37:08]     [skip] components\BulkSMS.tsx too large
+[09:37:08]     [skip] components\CatchLog.tsx too large
+[09:37:08]     [skip] components\Dashboard.tsx too large
+[09:37:08]     [skip] components\Finance.tsx too large
+[09:37:08]     [skip] components\Governance.tsx too large
+[09:37:08]     [skip] components\Inventory.tsx too large
+[09:37:08]     [skip] components\MemberProfile.tsx too large
+[09:37:08]     [skip] components\Members.tsx too large
+[09:37:08]   [groq] rate limited â€” waiting 60s
+[09:37:08]   [groq] rate limited â€” waiting 120s
+[09:37:08]     [error] components\SettingsModal.tsx: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kkb4q2tkf6yb1p2v48eh1fd0` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 98211, Requested 3642. Please try again in 26m40.992s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+[09:37:08]     [skip] components\SystemAdminDashboard.tsx too large
+[09:37:08]   [groq] rate limited â€” waiting 60s
+[09:37:08]   [groq] rate limited â€” waiting 120s
+[09:37:08]     [error] components\SystemAudit.tsx: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kkb4q2tkf6yb1p2v48eh1fd0` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 98001, Requested 4313. Please try again in 33m19.296s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+[09:37:08]   [groq] rate limited â€” waiting 60s
+[09:37:08]   [groq] rate limited â€” waiting 120s
+[09:37:08]     [error] components\TeamManagement.tsx: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kkb4q2tkf6yb1p2v48eh1fd0` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 97790, Requested 4340. Please try again in 30m40.32s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+[09:37:08]     [skip] components\TripRegistry.tsx too large
+[09:37:08]     [skip] components\USSDGateway.tsx too large
+[09:37:08]   [groq] rate limited â€” waiting 60s
+[09:37:08]   [groq] rate limited â€” waiting 120s
+[09:37:08]     [error] components\USSDSimulator.tsx: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.3-70b-versatile` in organization `org_01kkb4q2tkf6yb1p2v48eh1fd0` service tier `on_demand` on tokens per day (TPD): Limit 100000, Used 97580, Requested 5377. Please try again in 42m34.848s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+[09:37:08]     [services\geminiService.ts] 6 findings
+[09:37:08]     [budget] token limit reached (7517/6000)
+[09:37:08]     Score: 39.00 (improvement: -19.00)
+[09:37:08]   âœ— REJECTED (regressed by 19.00)
+[09:37:08]   ðŸŽ¯ New personal best: 20.00
+[09:37:08] Traceback (most recent call last):
+[09:37:08]   File "D:\Local Dev Console\autoresearch_local.py", line 659, in <module>
+[09:37:08]     mode_autonomous()
+[09:37:08]     ~~~~~~~~~~~~~~~^^
+[09:37:08]   File "D:\Local Dev Console\autoresearch_local.py", line 608, in mode_autonomous
+[09:37:08]     if is_plateaued(recent_results, threshold=0.01):
+[09:37:08]        ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[09:37:08]   File "D:\Local Dev Console\autoresearch_local.py", line 453, in is_plateaued
+[09:37:08]     improvement = score_before - score_after  # positive = better
+[09:37:08]                   ~~~~~~~~~~~~~^~~~~~~~~~~~~
+[09:37:08] TypeError: unsupported operand type(s) for -: 'str' and 'str'
+[12:28:54] Server started
+[14:39:04] Server started
+[14:39:12] Server started
+[14:39:23] Server started
+[14:55:50] >>> Starting agent: C:\Python313\python.exe D:\Local Dev Console\autoresearch_local.py autonomous
+[14:55:52] [error] GROQ_API_KEY not set.
+[14:55:52]   â†’ Get a free key at: https://console.groq.com
+[15:49:49] >>> Starting agent: C:\Python313\python.exe D:\Local Dev Console\autoresearch_local.py autonomous
+[15:49:52] [error] GROQ_API_KEY not set.
+[15:49:52]   â†’ Get a free key at: https://console.groq.com
+[16:11:27] Server started
+[16:17:32] >>> Starting agent: C:\Python313\python.exe D:\Local Dev Console\autoresearch_local.py autonomous
+[16:19:46] >>> Agent stopped by user
